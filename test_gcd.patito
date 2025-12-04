@@ -1,0 +1,15 @@
+program gcd ;
+vars a, b, temp : int ;
+main {
+    a = 48 ;
+    b = 18 ;
+
+    while (b != 0) do {
+        temp = b ;
+        b = a - b * (a / b) ;
+        a = temp ;
+    } ;
+
+    print(a) ;
+}
+end

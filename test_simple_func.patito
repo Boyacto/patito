@@ -1,0 +1,14 @@
+program simple_func ;
+vars result : int ;
+
+int add(a : int, b : int) {
+    vars sum : int ;
+    sum = a + b ;
+    return sum ;
+} ;
+
+main {
+    result = add(10, 20) ;
+    print(result) ;
+}
+end

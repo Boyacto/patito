@@ -1,0 +1,10 @@
+program error_type_assign ;
+vars x : int ;
+     y : float ;
+main {
+    x = 5 ;
+    y = 3.14 ;
+    x = y ;
+    print(x) ;
+}
+end

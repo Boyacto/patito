@@ -1,0 +1,20 @@
+program nested_call ;
+vars result : int ;
+
+int double(x : int) {
+    vars temp : int ;
+    temp = x + x ;
+    return temp ;
+} ;
+
+int quad(x : int) {
+    vars temp : int ;
+    temp = double(x) ;
+    return temp + temp ;
+} ;
+
+main {
+    result = quad(2) ;
+    print(result) ;
+}
+end

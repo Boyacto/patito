@@ -1,0 +1,12 @@
+program test_return ;
+vars result : int ;
+
+int getValue() {
+    return 42 ;
+} ;
+
+main {
+    result = getValue() ;
+    print(result) ;
+}
+end

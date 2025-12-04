@@ -1,0 +1,7 @@
+program syntax_error ;
+vars x : int ;
+main {
+    x = 5 + ;  // 문법 에러: 표현식 불완전
+    print(x) ;
+}
+end

@@ -1,0 +1,7 @@
+program simple ;
+vars x : int ;
+main {
+    x = 5 ;
+    print(x) ;
+}
+end

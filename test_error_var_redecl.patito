@@ -1,0 +1,7 @@
+program error_var_redecl ;
+vars x, x : int ;
+main {
+    x = 5 ;
+    print(x) ;
+}
+end

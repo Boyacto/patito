@@ -1,0 +1,15 @@
+program error_arg_type ;
+vars x : int ;
+     y : float ;
+
+int add(a : int, b : int) {
+    return a + b ;
+} ;
+
+main {
+    x = 5 ;
+    y = 3.14 ;
+    x = add(x, y) ;
+    print(x) ;
+}
+end

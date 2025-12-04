@@ -1,0 +1,25 @@
+program fibonacci_recursive ;
+vars n, i, result : int ;
+
+int fib(n : int) {
+    vars a, b : int ;
+    if (n <= 1) {
+        return n ;
+    } else {
+        a = fib(n - 1) ;
+        b = fib(n - 2) ;
+        return a + b ;
+    }
+} ;
+
+main {
+    n = 10 ;
+    i = 0 ;
+
+    while (i < n) do {
+        result = fib(i) ;
+        print(result) ;
+        i = i + 1 ;
+    } ;
+}
+end

@@ -1,0 +1,14 @@
+program error_return_type ;
+vars x : int ;
+
+int getValue() {
+    vars y : float ;
+    y = 3.14 ;
+    return y ;
+} ;
+
+main {
+    x = getValue() ;
+    print(x) ;
+}
+end

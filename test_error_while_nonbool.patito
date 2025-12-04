@@ -1,0 +1,11 @@
+program error_while_nonbool ;
+vars x, i : int ;
+main {
+    x = 10 ;
+    i = 0 ;
+    while (x) do {
+        print(i) ;
+        i = i + 1 ;
+    } ;
+}
+end

@@ -1,0 +1,11 @@
+program error_if_nonbool ;
+vars x : int ;
+main {
+    x = 5 ;
+    if (x) {
+        print(1) ;
+    } else {
+        print(0) ;
+    }
+}
+end

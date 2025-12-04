@@ -1,0 +1,11 @@
+program test2 ;
+vars a, b, c : int ;
+main {
+    a = 2 * 3 + 4 ;
+    b = 4 + 2 * 3 ;
+    c = 10 - 2 * 2 ;
+    print(a) ;
+    print(b) ;
+    print(c) ;
+}
+end

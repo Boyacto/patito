@@ -1,0 +1,19 @@
+program test_if ;
+vars x, y : int ;
+main {
+    x = 10 ;
+    y = 5 ;
+
+    if (x > y) {
+        print(1) ;
+    } else {
+        print(0) ;
+    } ;
+
+    if (x < y) {
+        print(1) ;
+    } else {
+        print(0) ;
+    } ;
+}
+end

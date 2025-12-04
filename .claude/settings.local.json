@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./patitoc.exe test:*)",
+      "Bash(./patitovm.exe test:*)",
+      "Bash(./patitovm.exe test_precedence.pobj:*)",
+      "Bash(go generate:*)",
+      "Bash(\"C:\\Program Files\\Microsoft\\jdk-17.0.17.10-hotspot\\bin\\java.exe\" -jar tools/antlr-4.13.2-complete.jar -Dlanguage=Go -listener -package gen -o internal/frontend/gen internal/frontend/grammar/Patito.g4)",
+      "Bash(./patitovm.exe test_factorial.pobj:*)",
+      "Bash(timeout 2 ./patitovm.exe:*)",
+      "Bash(echo:*)",
+      "Bash(dir:*)",
+      "Bash(go build:*)",
+      "Bash(./patitovm.exe test_simple.pobj:*)",
+      "Bash(./patitovm.exe test_if_else.pobj:*)",
+      "Bash(./patitoc.exe test_simple_func.patito test_simple_func.pobj)",
+      "Bash(./patitovm.exe test_sum_sequence.pobj:*)",
+      "Bash(./patitovm.exe test_gcd.pobj:*)",
+      "Bash(./patitovm.exe:*)",
+      "Bash(cat:*)",
+      "Bash(./patitoc.exe test_nested_call.patito:*)",
+      "Bash(for test in test_simple test_factorial test_simple_func test_nested_call test_simple_recursive)",
+      "Bash(do echo \"Testing $test:\")",
+      "Bash(./patitoc.exe $test.patito $test.pobj)",
+      "Bash(done)",
+      "Bash(./printquads.exe:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "Quads": [
+    {
+      "Op": 6,
+      "Arg1": 0,
+      "Arg2": 0,
+      "Res": 0
+    }
+  ],
+  "DirFunc": {},
+  "ConstTable": {}
+}

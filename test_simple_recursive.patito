@@ -1,0 +1,18 @@
+program simple_recursive ;
+vars result : int ;
+
+int factorial(n : int) {
+    vars temp : int ;
+    if (n <= 1) {
+        return 1 ;
+    } else {
+        temp = factorial(n - 1) ;
+        return n * temp ;
+    }
+} ;
+
+main {
+    result = factorial(3) ;
+    print(result) ;
+}
+end

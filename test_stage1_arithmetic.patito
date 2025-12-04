@@ -1,0 +1,9 @@
+program arithmetic ;
+vars x, y, z : int ;
+main {
+    x = 10 ;
+    y = 5 ;
+    z = x + y * 2 ;
+    print(z) ;
+}
+end

@@ -1,0 +1,13 @@
+program factorial ;
+vars n, result, i : int ;
+main {
+    n = 5 ;
+    result = 1 ;
+    i = 1 ;
+    while (i <= n) do {
+        result = result * i ;
+        i = i + 1 ;
+    } ;
+    print(result) ;
+}
+end

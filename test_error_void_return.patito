@@ -1,0 +1,13 @@
+program error_void_return ;
+vars x : int ;
+
+void doSomething() {
+    x = 5 ;
+    return 10 ;
+} ;
+
+main {
+    doSomething() ;
+    print(x) ;
+}
+end

@@ -1,0 +1,16 @@
+program power ;
+vars base, exp, result, i : int ;
+main {
+    base = 2 ;
+    exp = 8 ;
+    result = 1 ;
+    i = 0 ;
+
+    while (i < exp) do {
+        result = result * base ;
+        i = i + 1 ;
+    } ;
+
+    print(result) ;
+}
+end

@@ -1,0 +1,16 @@
+program error_func_redecl ;
+vars x : int ;
+
+int add(a : int, b : int) {
+    return a + b ;
+} ;
+
+int add(x : int, y : int) {
+    return x + y ;
+} ;
+
+main {
+    x = add(1, 2) ;
+    print(x) ;
+}
+end

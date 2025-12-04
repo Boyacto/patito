@@ -1,0 +1,32 @@
+{
+  "Quads": [
+    {
+      "Op": 11,
+      "Arg1": 0,
+      "Arg2": 0,
+      "Res": 1
+    },
+    {
+      "Op": 4,
+      "Arg1": 9000,
+      "Arg2": 0,
+      "Res": 1000
+    },
+    {
+      "Op": 14,
+      "Arg1": 1000,
+      "Arg2": 0,
+      "Res": 0
+    }
+  ],
+  "DirFunc": {},
+  "ConstTable": {
+    "Entries": [
+      {
+        "Value": 5,
+        "Type": 0,
+        "Addr": 9000
+      }
+    ]
+  }
+}

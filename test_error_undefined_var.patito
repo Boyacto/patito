@@ -1,0 +1,8 @@
+program error_undefined_var ;
+vars x : int ;
+main {
+    x = 5 ;
+    y = 10 ;
+    print(x) ;
+}
+end

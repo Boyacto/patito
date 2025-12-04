@@ -1,0 +1,7 @@
+program error_undefined_func ;
+vars x : int ;
+main {
+    x = multiply(5, 3) ;
+    print(x) ;
+}
+end
